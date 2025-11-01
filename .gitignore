@@ -1,0 +1,8 @@
+﻿.venv/
+venv/
+__pycache__/
+*.pyc
+hf_cache/
+out/
+data/
+catboost_info/
